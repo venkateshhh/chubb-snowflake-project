@@ -1,0 +1,6 @@
+SELECT POLICYNUMBER,
+SNOWFLAKE.CORTEX.COMPLETE(
+  'mistral-large',
+  'Summarize this policy: ' || POLICYHOLDERNAME || ', premium ' || PREMIUMAMOUNT
+) AS SUMMARY
+FROM POLICIES;

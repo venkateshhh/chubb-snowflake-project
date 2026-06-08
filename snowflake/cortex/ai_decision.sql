@@ -1,0 +1,6 @@
+SELECT POLICYNUMBER,
+SNOWFLAKE.CORTEX.COMPLETE(
+  'mistral-large',
+  'Should we ACCEPT or DECLINE this policy? premium=' || PREMIUMAMOUNT || ', region=' || REGION
+) AS DECISION
+FROM POLICIES;
